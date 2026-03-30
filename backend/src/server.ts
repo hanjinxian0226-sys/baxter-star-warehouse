@@ -311,3 +311,9 @@ app.get("/test", (req, res) => {
     time: new Date()
   });
 });
+app.get("/products", (req, res) => {
+  res.json([
+    { name: "iPhone 17", storage: "256GB", color: "Black", stock: 17 },
+    { name: "iPhone 17 Pro", storage: "256GB", color: "Silver", stock: 5 }
+  ]);
+});
