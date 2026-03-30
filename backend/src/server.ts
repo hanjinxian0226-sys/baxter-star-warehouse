@@ -296,7 +296,12 @@ app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
 app.get("/", (req, res) => {
   res.send("Baxter API is running 🚀");
 });
-
+app.get("/test", (req, res) => {
+  res.json({
+    message: "API working",
+    status: "success"
+  });
+});
 app.listen(PORT, () => {
   console.log(`Auth server running...`);
 });
