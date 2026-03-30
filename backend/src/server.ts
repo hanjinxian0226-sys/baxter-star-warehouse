@@ -293,10 +293,10 @@ app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
   console.error(err);
   return res.status(500).json({ message: "服务器错误" });
 });
-
-app.listen(PORT, () => {
-  console.log(`Auth server running on http://localhost:${PORT}`);
-});
 app.get("/", (req, res) => {
   res.send("Baxter API is running 🚀");
+});
+
+app.listen(PORT, () => {
+  console.log(`Auth server running...`);
 });
