@@ -300,3 +300,9 @@ app.get("/", (req, res) => {
 app.listen(PORT, () => {
   console.log(`Auth server running...`);
 });
+app.get("/test", (req, res) => {
+  res.json({
+    message: "API working",
+    time: new Date()
+  });
+});
