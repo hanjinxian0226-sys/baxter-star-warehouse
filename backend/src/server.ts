@@ -297,3 +297,6 @@ app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
 app.listen(PORT, () => {
   console.log(`Auth server running on http://localhost:${PORT}`);
 });
+app.get("/", (req, res) => {
+  res.send("Baxter API is running 🚀");
+});
